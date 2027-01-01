@@ -17,7 +17,13 @@
 <path d="M46 34H94" stroke="#81dec3" stroke-width="2"/>
 <text x="108" y="39" fill="#9ee6cf" font-family="Consolas, monospace" font-size="13" letter-spacing="2">BUILD · LEARN · ITERATE</text>
 <text x="46" y="111" fill="#f2f7f4" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="53" letter-spacing="-1">Mohammad Borji</text>
-<text x="48" y="151" fill="#8de6ce" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600">AI agents · Data · Frontend</text>
+<defs><clipPath id="typing"><rect x="46" y="128" width="510" height="34"><animate attributeName="width" values="0;510;510;0" keyTimes="0;0.28;0.85;1" dur="4s" repeatCount="indefinite"/></rect></clipPath><style>.typing-static{display:none}@media(prefers-reduced-motion:reduce){.typing-motion{display:none}.typing-static{display:block}}</style></defs>
+<g class="typing-motion" clip-path="url(#typing)" font-family="Consolas, monospace" font-size="22" font-weight="600" fill="#8de6ce">
+  <text x="48" y="151" opacity="1">AI Agent Engineering<animate attributeName="opacity" values="1;0;0" keyTimes="0;0.33333;1" dur="12s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="48" y="151" opacity="0">Machine Learning &amp; Data<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33333;0.66667;1" dur="12s" calcMode="discrete" repeatCount="indefinite"/></text>
+  <text x="48" y="151" opacity="0">Frontend for Intelligent Products<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.66667;1" dur="12s" calcMode="discrete" repeatCount="indefinite"/></text>
+</g>
+<text class="typing-static" x="48" y="151" font-family="Consolas, monospace" font-weight="600" font-size="22" fill="#8de6ce">AI Agent Engineering</text>
 <text x="48" y="185" fill="#becdd0" font-family="Arial, Helvetica, sans-serif" font-size="17">Think in problems. Build solutions. Engineer intelligence.</text>
 <g font-family="Consolas, monospace" font-size="13">
  <rect x="48" y="223" width="98" height="32" rx="16" fill="#173a3b" stroke="#32585b"/>
