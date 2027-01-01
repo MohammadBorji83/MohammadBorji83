@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 300" width="1060" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Mohammad Borji — Intelligent systems, practical products</title>
+<desc id="desc">A dark editorial banner with an animated signal flowing through an agent's input, plan, tools, verification and output.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#10202a"/><stop offset="1" stop-color="#081319"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#3a6066"/><stop offset=".5" stop-color="#54d3b2"/><stop offset="1" stop-color="#85e1c7"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#c1f3e4" stroke-opacity=".055"/></pattern>
+ <style>
+ .signal{fill:#9ef4d7;stroke:#132d2d;stroke-width:2}
+ .pulse{animation:breath 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ @keyframes breath{0%,100%{opacity:.6}50%{opacity:1}}
+ @media (prefers-reduced-motion:reduce){.signal{display:none}.pulse{animation:none}}
+ </style>
+</defs>
+<rect x="1" y="1" width="1058" height="298" rx="20" fill="url(#bg)" stroke="#31535a"/>
+<rect x="1" y="1" width="1058" height="298" rx="20" fill="url(#grid)"/>
+<path d="M46 34H94" stroke="#81dec3" stroke-width="2"/>
+<text x="108" y="39" fill="#9ee6cf" font-family="Consolas, monospace" font-size="13" letter-spacing="2">BUILD · LEARN · ITERATE</text>
+<text x="46" y="111" fill="#f2f7f4" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="53" letter-spacing="-1">Mohammad Borji</text>
+<text x="48" y="151" fill="#8de6ce" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600">AI agents &amp; intelligent software</text>
+<text x="48" y="185" fill="#becdd0" font-family="Arial, Helvetica, sans-serif" font-size="17">Think in problems. Build solutions. Engineer intelligence.</text>
+<g font-family="Consolas, monospace" font-size="13">
+ <rect x="48" y="223" width="98" height="32" rx="16" fill="#173a3b" stroke="#32585b"/>
+ <text x="97" y="244" text-anchor="middle" fill="#a6ecd8">PYTHON</text>
+ <rect x="157" y="223" width="112" height="32" rx="16" fill="#173a3b" stroke="#32585b"/>
+ <text x="213" y="244" text-anchor="middle" fill="#a6ecd8">AI AGENTS</text>
+ <rect x="280" y="223" width="124" height="32" rx="16" fill="#173a3b" stroke="#32585b"/>
+ <text x="342" y="244" text-anchor="middle" fill="#a6ecd8">DATA + ML</text>
+</g>
+<line x1="583" y1="38" x2="583" y2="262" stroke="#3c5a62"/>
+<g transform="translate(612 38)">
+ <text x="0" y="1" fill="#88a2a5" font-family="Consolas, monospace" font-size="12" letter-spacing="2">A G E N T  /  L O O P</text>
+ <g fill="none" stroke="url(#line)" stroke-width="2.2">
+  <path d="M51 63H168"/>
+  <path d="M251 63H346V117H251"/>
+  <path d="M168 117H51V171H168"/>
+  <path d="M251 171H346"/>
+ </g>
+ <g font-family="Consolas, monospace" font-size="12" text-anchor="middle">
+  <rect x="0" y="42" width="103" height="42" rx="8" fill="#16333a" stroke="#4c757c"/>
+  <text x="51.5" y="67" fill="#e2f6f1">01 INPUT</text>
+  <rect x="119" y="42" width="132" height="42" rx="8" fill="#18433f" stroke="#79cdb5"/>
+  <text x="185" y="67" fill="#d2f8ea">02 PLAN</text>
+  <rect x="273" y="96" width="127" height="42" rx="8" fill="#16333a" stroke="#4c757c"/>
+  <text x="336.5" y="121" fill="#e2f6f1">03 TOOLS</text>
+  <rect x="119" y="96" width="132" height="42" rx="8" fill="#18433f" stroke="#79cdb5"/>
+  <text x="185" y="121" fill="#d2f8ea">04 VERIFY</text>
+  <rect x="119" y="150" width="132" height="42" rx="8" fill="#18433f" stroke="#79cdb5"/>
+  <text x="185" y="175" fill="#d2f8ea">05 OUTPUT</text>
+  <circle class="pulse" cx="352" cy="171" r="6" fill="#8de6ce"/>
+  <text x="352" y="197" fill="#83a9a6" font-size="10">DELIVERED</text>
+ </g>
+ <g class="signal" opacity=".95">
+  <circle r="5"><animateMotion dur="5.4s" repeatCount="indefinite" path="M103 63 H119 M251 63 H346 V96 M273 117 H251 M119 117 H51 V171 H119 M251 171 H346"/></circle>
+  <circle r="3" opacity=".65"><animateMotion dur="5.4s" begin="-2.7s" repeatCount="indefinite" path="M103 63 H119 M251 63 H346 V96 M273 117 H251 M119 117 H51 V171 H119 M251 171 H346"/></circle>
+ </g>
+ <text x="0" y="228" fill="#9ab4b5" font-family="Arial, Helvetica, sans-serif" font-size="12">Model plans. Tools execute. Results are verified.</text>
+</g>
+</svg>
