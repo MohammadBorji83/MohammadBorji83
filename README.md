@@ -5,6 +5,7 @@
 <p align="center">
   <a href="#skills">Skills</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/MohammadBorji83">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://t.me/MohammadBorji007">Telegram</a> &nbsp;·&nbsp;
   <a href="mailto:mohammad.programer.front@gmail.com">Contact</a>
 </p>
 
@@ -53,7 +54,18 @@ I'm **Mohammad Borji**, a Computer Engineering student focused on **AI agent eng
 
 من محمد برجی، دانشجوی مهندسی کامپیوتر و علاقه‌مند به **مهندسی ایجنت‌های هوش مصنوعی، یادگیری ماشین و حل مسئله** هستم. تمرکزم ساخت محصولاتی است که با ترکیب داده، هوش مصنوعی و رابط کاربری مناسب، مسائل واقعی را حل می‌کنند.
 
+---
+
+## Let's connect
+
+<p align="center"><strong>Have a problem worth solving?</strong><br/>Let's turn it into something useful.</p>
+
 <p align="center">
-  <strong>Curious by nature. Practical by design.</strong><br/>
-  <a href="mailto:mohammad.programer.front@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/MohammadBorji83">LinkedIn</a>
+  <a href="https://t.me/MohammadBorji007" title="Telegram"><img src="./assets/contact-telegram.svg" width="132" alt="Telegram" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/MohammadBorji83" title="LinkedIn"><img src="./assets/contact-linkedin.svg" width="132" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:mohammad.programer.front@gmail.com" title="Email"><img src="./assets/contact-email.svg" width="132" alt="Email" /></a>
 </p>
+
+<p align="center"><a href="https://t.me/MohammadBorji007">@MohammadBorji007</a></p>
