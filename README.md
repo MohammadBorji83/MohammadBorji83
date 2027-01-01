@@ -1,65 +1,105 @@
-
-
-# 👋 سلام! من محمدم  
-
-- 👨‍💻 دانشجوی مهندسی کامپیوتر و عاشق دنیای برنامه‌نویسی  
-- 🚀 در حال ساخت **لندینگ‌پیج‌های جذاب** با React + Tailwind + Framer Motion  
-- 🎯 تمرکز فعلی: یادگیری عمیق، پروژه‌محور و ساخت رزومه قوی  
-- 🤝 مشتاق همکاری در پروژه‌های آموزشی و متن‌باز  
-- 📫 راه‌های ارتباطی:  
-  - 📧 ایمیل: **mohammad.programer.front@gmail.com**  
-  - 🔗 لینکدین: [www.linkedin.com/in/MohammadBorji83](https://www.linkedin.com/in/MohammadBorji83)  
-
----
-
-## ✨ یه بیت از مولانا
-> ای برادر تو همه اندیشه‌ای  
-> مابقی خود استخوان و ریشه‌ای  
-
----
-
-## 📊 آمار گیت‌هاب من
-![Mohammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=MohammadBorji83&show_icons=true&theme=tokyonight)  
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=MohammadBorji83&theme=tokyonight&hide_border=true)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadBorji83&layout=compact&theme=tokyonight)  
-
----
-
-
+<p align="center">
+  <img src="./assets/agent-signal.svg" width="100%" alt="Mohammad Borji — AI agents and intelligent software. Animated agent workflow: input, plan, tools, verification, output." />
+</p>
 
 <p align="center">
-  <a href="https://github.com/MohammadBorji83">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Mohammad+Borji!;A+Passionate+Frontend+Developer;Love+Coding+%26+Learning+New+Things&background=000000" alt="Typing SVG">
-  </a>
+  <a href="https://github.com/MohammadBorji83/DataDoctor"><strong>DataDoctor</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/MohammadBorji83">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:mohammad.programer.front@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="#فارسی">فارسی</a>
 </p>
 
+# From complex problems to intelligent products.
 
+I'm **Mohammad Borji**, a Computer Engineering student focused on **AI agents, data engineering and practical software development**.
 
-# 👋 Hi, I'm Mohammad  
+I enjoy turning messy, real-world problems into usable products. My approach is simple: understand the problem, design the right workflow, build it, test it, and keep improving it. I'm particularly interested in agent systems where an LLM plans, deterministic tools perform the work, and the results can be verified.
 
-- 👨‍💻 Computer Engineering student & passionate about programming  
-- 🚀 Currently building **stunning landing pages** with React + Tailwind + Framer Motion  
-- 🎯 Focused on learning deeply, project-based, and building a strong portfolio  
-- 🤝 Open to collaboration on educational & open-source projects  
-- 📫 Contact me:  
-  - 📧 Email: **mohammad.programer.front@gmail.com**  
-  - 🔗 LinkedIn: [www.linkedin.com/in/MohammadBorji83](https://www.linkedin.com/in/MohammadBorji83)  
+## Featured — DataDoctor
+
+**An AI-assisted data quality and preparation agent.**
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <strong>The problem</strong><br />
+      Raw spreadsheets often contain missing values, duplicates, inconsistent categories and unusual observations. Identifying these issues manually is time-consuming.
+      <br /><br />
+      <strong>The approach</strong><br />
+      DataDoctor profiles CSV and Excel files, detects quality issues, proposes changes for human review, and exports a processed copy with an audit report. Optional Gemini planning works with deterministic Python tools.
+    </td>
+    <td width="42%" valign="top">
+      <strong>Engineering</strong><br />
+      Python · FastAPI · Pandas · Gemini
+      <br /><br />
+      <strong>Verified example</strong><br />
+      A synthetic 2,000-row sales dataset was processed and checked against expected results, including grouped analysis and file exports.
+      <br /><br />
+      <strong>Status</strong><br />
+      Public MVP · preprocessing capabilities in active development
+    </td>
+  </tr>
+</table>
+
+[**Explore the source →**](https://github.com/MohammadBorji83/DataDoctor) &nbsp;·&nbsp; [**Try the live demo →**](https://datadoctor-r5qr.onrender.com)
+
+> Use the public demo with synthetic, non-sensitive data. It is a portfolio MVP, not a production multi-user data platform.
+
+## Selected work
+
+| Project | What it demonstrates | Explore |
+| :--- | :--- | :--- |
+| **Thirdline Football Analytics** | Data analysis, interactive visualizations and comparisons across 3,970 historical football matches. | [Source](https://github.com/MohammadBorji83/Thirdline-Football-Analytics) · [Demo](https://frontend-red-eta-73.vercel.app) |
+| **VELORIS GT** | Premium automotive experience, interactive 3D and motion-led product storytelling. | [Source](https://github.com/MohammadBorji83/Veloris-GT) · [Demo](https://veloris-gt.vercel.app) |
+| **Fjordline Retreat** | Cinematic hospitality website with an immersive scroll experience and booking flow. | [Source](https://github.com/MohammadBorji83/Fjordline-Retreat) · [Demo](https://fjordline-retreat.vercel.app) |
+| **Roamline** | English-language e-commerce concept and product-focused interface design. | [Source](https://github.com/MohammadBorji83/Roamiline) |
+| **Toranj V2** | Restaurant menu, cart, order flow and management interface prototype. | [Source](https://github.com/MohammadBorji83/Toranj-Restaurant-V2) |
+| **Cheetoz Next V2** | Bilingual brand landing-page redesign and responsive frontend engineering. | [Source](https://github.com/MohammadBorji83/Cheetoz-Next-V2) · [Demo](https://cheetoz-next-v2.vercel.app) |
+
+## AI lab · what I'm working toward
+
+| Project | Direction | Status |
+| :--- | :--- | :--- |
+| **DataDoctor** | Goal-aware data preparation and validation | Public MVP |
+| **PaperAgent** | Document extraction, OCR verification and scientific translation | In development |
+| **QuotePilot** | Mobile-first invoice assistant for small businesses | Concept / design |
+| **CodeAgent** | Coding assistant with tests, approval and verified bug memory | Concept / design |
+
+## Technical toolkit
+
+| Area | Tools and concepts |
+| :--- | :--- |
+| **AI / agent engineering** | LLM integration, structured tool calling, agent workflows, human-in-the-loop validation |
+| **Data / backend** | Python, Pandas, NumPy, FastAPI, REST APIs, Git |
+| **Frontend / product** | TypeScript, JavaScript, React, Next.js, responsive UI, Tailwind CSS, GSAP |
+| **Currently learning deeply** | Machine learning, PyTorch, RAG, model and agent evaluation |
+
+## How I build
+
+```mermaid
+flowchart LR
+    A[Understand the problem] --> B[Define the MVP]
+    B --> C[Design the workflow]
+    C --> D[Build and test]
+    D --> E[Deploy]
+    E --> F[Learn and iterate]
+```
+
+I value clear interfaces, reproducible experiments, honest technical claims and thoughtful engineering. A working solution is more important than a complicated architecture.
 
 ---
 
-## 🛠 Languages and Tools  
+<a id="fa"></a>
+## فارسی
 
-<p align="left"> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-<a href="https://www.framer.com/motion/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/framer-motion.svg" alt="framer motion" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
+سلام، من محمد برجی، دانشجوی مهندسی کامپیوتر هستم. تمرکز اصلی من روی **مهندسی ایجنت‌های هوش مصنوعی، داده و ساخت محصولات کاربردی** است. طراحی و توسعه وب را به‌عنوان ابزاری برای تبدیل ایده‌ها و راه‌حل‌های فنی به محصول واقعی دنبال می‌کنم.
+
+**DataDoctor** نخستین پروژه ایجنتی منتشرشده من است؛ هدف آن تسهیل بررسی، پاک‌سازی و آماده‌سازی داده است. در ادامه روی PaperAgent، QuotePilot و CodeAgent کار می‌کنم و تلاش دارم مفاهیم یادگیری ماشین و هوش مصنوعی را به‌صورت پروژه‌محور و قابل ارزیابی یاد بگیرم.
+
+برای همکاری، پیشنهاد پروژه یا گفت‌وگوی فنی خوشحال می‌شوم در ارتباط باشیم.
+
+<p align="center">
+  <a href="mailto:mohammad.programer.front@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/MohammadBorji83">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/MohammadBorji83?tab=repositories">All repositories</a>
 </p>
-
-
-
