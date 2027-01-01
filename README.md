@@ -8,50 +8,69 @@
 
 ---
 
-## I build agents that solve problems.
+## About Me
 
-I'm **Mohammad Borji**, a Computer Engineering student focused on **AI agent engineering, machine learning and intelligent products**. I combine Python and data-driven systems with frontend engineering to turn ideas into usable software.
+I'm **Mohammad Borji**, a Computer Engineering student focused on **AI agent engineering, machine learning and intelligent software systems**.
 
-> **My approach:** understand the problem, design the solution, build the MVP, verify the result.
-
-## Currently shipping · DataDoctor
-
-<table>
-  <tr>
-    <td>
-      <h3>DataDoctor</h3>
-      <p><strong>AI-assisted data preparation</strong> for CSV and Excel.</p>
-      <p>An agent profiles data, selects validation tools, proposes cleaning actions and exports a processed dataset with a report.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Pandas</code> <code>Gemini</code></p>
-      <p><strong>Public MVP</strong> · Tested with a synthetic 2,000-row dataset, including model-assisted tool selection.</p>
-      <a href="https://datadoctor-r5qr.onrender.com"><strong>Live demo →</strong></a>
-      <br/><sub>Try the public demo with synthetic, non-sensitive data.</sub>
-    </td>
-  </tr>
-</table>
-
-<a id="skills"></a>
-## Skills &amp; technical focus
-
-<p align="center">
-  <img src="./assets/skills-map.svg" width="100%" alt="AI agents: LLM integration, Gemini, tool calling, planning, validation. Python ecosystem: Pandas, NumPy, Matplotlib, Seaborn, FastAPI. Learning and applying machine learning: scikit-learn, PyTorch, RAG and evaluation. Frontend: React, Next.js, TypeScript, Tailwind, GSAP. Problem solving: algorithms, debugging, testing and MVP design." />
-</p>
-
-## Agent lab
-
-**Building**
-- **PaperAgent** · Document extraction, OCR verification and scientific translation.
-- **DataDoctor** · Goal-aware ML preprocessing and more reliable agent planning.
-
-**Exploring**
-- **QuotePilot** · AI-assisted invoices for small businesses.
-- **CodeAgent** · Coding workflows with verified bug memory and testing.
+I work at the intersection of AI, data and frontend development. I enjoy breaking down complex problems, designing practical solutions, and turning ideas into reliable, user-friendly products. I care about how software thinks, how it works, and how people experience it.
 
 ---
 
-### فارسی
+## Technical Skills
 
-من محمد برجی، دانشجوی مهندسی کامپیوتر و علاقه‌مند به **مهندسی ایجنت‌های هوش مصنوعی، یادگیری ماشین و حل مسئله** هستم. تمرکزم ساخت محصولاتی است که با ترکیب داده، هوش مصنوعی و رابط کاربری مناسب، مسائل واقعی را حل می‌کنند.
+<p align="center">
+  <strong>AI &amp; Data</strong><br/>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch,sklearn&amp;theme=dark" alt="Python, FastAPI, PyTorch, scikit-learn" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-15224A?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-246170?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-3F7893?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/LLM%20Agents-247A70?style=for-the-badge" alt="LLM agents" />
+</p>
+
+<p align="center">
+  <strong>Frontend &amp; Software Engineering</strong><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,git&amp;theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Git" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Problem%20Solving-223C54?style=for-the-badge" alt="Problem solving" />
+  <img src="https://img.shields.io/badge/Algorithms-34455C?style=for-the-badge" alt="Algorithms" />
+  <img src="https://img.shields.io/badge/UI%2FUX%20%26%20HCI-46516D?style=for-the-badge" alt="UI, UX and HCI" />
+  <img src="https://img.shields.io/badge/Testing%20%26%20Debugging-226658?style=for-the-badge" alt="Testing and debugging" />
+</p>
+
+---
+
+## Areas of Focus
+
+| Area | What I work on |
+| :--- | :--- |
+| **AI Agent Engineering** | LLM integration, tool calling, planning, validation and human-in-the-loop workflows |
+| **Data &amp; Machine Learning** | Data profiling, preprocessing, analysis, visualization, ML algorithms and evaluation |
+| **Software Engineering** | Problem decomposition, requirements analysis, MVP development, testing and debugging |
+| **Frontend Engineering** | Responsive interfaces, interactive experiences, accessibility and motion design |
+
+I'm continuing to deepen my skills in **machine learning, PyTorch, retrieval-augmented generation (RAG) and agent evaluation**, with an emphasis on hands-on learning and practical application.
+
+---
+
+## Engineering Mindset
+
+<p align="center">
+  <strong>Understand the problem before choosing the tool.</strong>
+</p>
+
+```mermaid
+flowchart LR
+    A[Understand] --> B[Design]
+    B --> C[Build]
+    C --> D[Verify]
+    D --> E[Improve]
+```
 
 ---
 
