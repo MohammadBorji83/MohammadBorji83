@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MohammadBorji83/DataDoctor"><strong>Featured project</strong></a> &nbsp;·&nbsp;
   <a href="#skills">Skills</a> &nbsp;·&nbsp;
-  <a href="#projects">Projects</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/MohammadBorji83">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:mohammad.programer.front@gmail.com">Contact</a>
 </p>
@@ -26,7 +24,7 @@ I'm **Mohammad Borji**, a Computer Engineering student focused on **AI agent eng
       <p>An agent profiles data, selects validation tools, proposes cleaning actions and exports a processed dataset with a report.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>Pandas</code> <code>Gemini</code></p>
       <p><strong>Public MVP</strong> · Tested with a synthetic 2,000-row dataset, including model-assisted tool selection.</p>
-      <a href="https://github.com/MohammadBorji83/DataDoctor"><strong>Source code →</strong></a> &nbsp; | &nbsp; <a href="https://datadoctor-r5qr.onrender.com"><strong>Live demo →</strong></a>
+      <a href="https://datadoctor-r5qr.onrender.com"><strong>Live demo →</strong></a>
       <br/><sub>Try the public demo with synthetic, non-sensitive data.</sub>
     </td>
   </tr>
@@ -48,25 +46,6 @@ I'm **Mohammad Borji**, a Computer Engineering student focused on **AI agent eng
 **Exploring**
 - **QuotePilot** · AI-assisted invoices for small businesses.
 - **CodeAgent** · Coding workflows with verified bug memory and testing.
-
-<a id="projects"></a>
-## Selected projects
-
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| **Thirdline** | Football data analysis · 3,970 historical matches | [Repo](https://github.com/MohammadBorji83/Thirdline-Football-Analytics) · [Demo](https://frontend-red-eta-73.vercel.app) |
-| **VELORIS GT** | 3D interaction · premium frontend | [Repo](https://github.com/MohammadBorji83/Veloris-GT) · [Demo](https://veloris-gt.vercel.app) |
-| **Fjordline** | Cinematic UI · scroll storytelling | [Repo](https://github.com/MohammadBorji83/Fjordline-Retreat) · [Demo](https://fjordline-retreat.vercel.app) |
-| **Roamline** | E-commerce · product UX | [Repo](https://github.com/MohammadBorji83/Roamiline) |
-
-<details>
-<summary><strong>More web projects</strong></summary>
-
-- [Toranj V2](https://github.com/MohammadBorji83/Toranj-Restaurant-V2) · Restaurant ordering and management prototype.
-- [Cheetoz Next V2](https://github.com/MohammadBorji83/Cheetoz-Next-V2) · Bilingual brand redesign and responsive landing page.
-- [Browse all repositories](https://github.com/MohammadBorji83?tab=repositories)
-
-</details>
 
 ---
 
