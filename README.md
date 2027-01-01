@@ -1,13 +1,12 @@
-<p align="center">
-  <img src="./assets/agent-signal.svg" width="100%" alt="Mohammad Borji — AI agents, data and frontend. Animated agent workflow from input to verified output." />
-</p>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=28&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Hi%2C%20I'm%20Mohammad%20Borji!;AI%20Agent%20Developer%20%7C%20Problem%20Solver;Machine%20Learning%20%26%20Data;Frontend%20for%20Intelligent%20Products" alt="Hi, I'm Mohammad Borji! AI Agent Developer, Machine Learning and Data, Frontend Engineering." />
+</h1>
 
 <p align="center">
-  <a href="#skills">Skills</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/MohammadBorji83">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://t.me/MohammadBorji007">Telegram</a> &nbsp;·&nbsp;
-  <a href="mailto:mohammad.programer.front@gmail.com">Contact</a>
+  <em>Think in problems. Build solutions. Engineer intelligence.</em>
 </p>
+
+---
 
 ## I build agents that solve problems.
 
@@ -56,16 +55,20 @@ I'm **Mohammad Borji**, a Computer Engineering student focused on **AI agent eng
 
 ---
 
-## Let's connect
-
-<p align="center"><strong>Have a problem worth solving?</strong><br/>Let's turn it into something useful.</p>
+## Let's Connect
 
 <p align="center">
-  <a href="https://t.me/MohammadBorji007" title="Telegram"><img src="./assets/contact-telegram.svg" width="132" alt="Telegram" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/MohammadBorji83" title="LinkedIn"><img src="./assets/contact-linkedin.svg" width="132" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:mohammad.programer.front@gmail.com" title="Email"><img src="./assets/contact-email.svg" width="132" alt="Email" /></a>
+  <em>Have a real problem to solve? Let's build something useful together.</em>
 </p>
-
-<p align="center"><a href="https://t.me/MohammadBorji007">@MohammadBorji007</a></p>
+<br/>
+<p align="center">
+  <a href="https://t.me/MohammadBorji007" title="Telegram"><img src="./assets/telegram-icon.svg" height="44" alt="Telegram" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/MohammadBorji83" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:mohammad.programer.front@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" /></a>
+</p>
+<br/>
+<p align="center">
+  <sub><a href="https://t.me/MohammadBorji007">@MohammadBorji007</a> · <a href="mailto:mohammad.programer.front@gmail.com">Email me</a></sub>
+</p>
