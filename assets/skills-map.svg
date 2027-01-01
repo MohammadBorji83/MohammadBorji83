@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="350" viewBox="0 0 1060 350" role="img" aria-labelledby="title desc">
+<title id="title">Technical skills and learning focus</title>
+<desc id="desc">AI agents, Python and data libraries, machine learning and problem-solving, frontend and product design.</desc>
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17282e"/><stop offset="1" stop-color="#102026"/></linearGradient>
+ <style>.head{font:600 22px Arial,Helvetica,sans-serif;fill:#f1f7f6}.body{font:16px Arial,Helvetica,sans-serif;fill:#b9ccd0}.small{font:13px Consolas,monospace;letter-spacing:1px}.icon{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+</defs>
+<rect x="1" y="1" width="1058" height="348" rx="18" fill="#0c181d" stroke="#34535a"/>
+<g transform="translate(19 18)">
+ <rect width="1019" height="86" rx="11" fill="url(#panel)" stroke="#427468"/>
+ <rect x="0" y="15" width="4" height="56" rx="2" fill="#86e3c4"/>
+ <g transform="translate(24 19)" class="icon" stroke="#86e3c4"><circle cx="24" cy="23" r="8"/><circle cx="4" cy="6" r="4"/><circle cx="45" cy="6" r="4"/><circle cx="4" cy="40" r="4"/><circle cx="45" cy="40" r="4"/><path d="M7 9L18 17M31 17L42 9M7 37L18 29M31 29L42 37"/></g>
+ <text x="90" y="28" class="small" fill="#86e3c4">01 / PRIMARY FOCUS</text><text x="90" y="54" class="head">AI Agents &amp; Applied AI</text>
+ <text x="519" y="35" class="body">LLM integration · Gemini · Tool calling · Agent workflows</text>
+ <text x="519" y="59" class="body">Planning · Human approval · Validation · Evaluation</text>
+</g>
+<g transform="translate(19 115)">
+ <rect width="502" height="108" rx="11" fill="url(#panel)" stroke="#405c6f"/>
+ <rect x="0" y="17" width="4" height="74" rx="2" fill="#89bcf0"/>
+ <g transform="translate(24 25)" class="icon" stroke="#89bcf0"><rect x="1" y="1" width="43" height="37" rx="4"/><path d="M2 13H43M15 2V38M29 2V38M2 25H43"/></g>
+ <text x="87" y="27" class="small" fill="#89bcf0">02 / DATA &amp; BACKEND</text><text x="87" y="52" class="head">Python Ecosystem</text>
+ <text x="87" y="77" class="body">Python · Pandas · NumPy · FastAPI</text>
+ <text x="87" y="96" class="body">Matplotlib · Seaborn · REST APIs</text>
+</g>
+<g transform="translate(536 115)">
+ <rect width="502" height="108" rx="11" fill="url(#panel)" stroke="#665b42"/>
+ <rect x="0" y="17" width="4" height="74" rx="2" fill="#f2d094"/>
+ <g transform="translate(24 25)" class="icon" stroke="#f2d094"><path d="M3 40V5M3 40H46"/><path d="M8 33L18 18L28 26L43 6"/><circle cx="18" cy="18" r="3" fill="#102026"/><circle cx="28" cy="26" r="3" fill="#102026"/></g>
+ <text x="87" y="27" class="small" fill="#f2d094">03 / LEARNING &amp; APPLYING</text><text x="87" y="52" class="head">Machine Learning</text>
+ <text x="87" y="77" class="body">scikit-learn · PyTorch · ML pipelines</text>
+ <text x="87" y="96" class="body">Data mining · RAG · Model evaluation</text>
+</g>
+<g transform="translate(19 234)">
+ <rect width="502" height="98" rx="11" fill="url(#panel)" stroke="#56516c"/>
+ <rect x="0" y="17" width="4" height="64" rx="2" fill="#bea5ed"/>
+ <g transform="translate(24 24)" class="icon" stroke="#bea5ed"><path d="M16 6L4 20L16 34M31 6L43 20L31 34M27 2L20 38"/></g>
+ <text x="87" y="27" class="small" fill="#bea5ed">04 / PRODUCT INTERFACE</text><text x="87" y="52" class="head">Frontend Engineering</text>
+ <text x="87" y="78" class="body">React · Next.js · TypeScript · Tailwind · GSAP</text>
+</g>
+<g transform="translate(536 234)">
+ <rect width="502" height="98" rx="11" fill="url(#panel)" stroke="#526870"/>
+ <rect x="0" y="17" width="4" height="64" rx="2" fill="#a5dad6"/>
+ <g transform="translate(24 24)" class="icon" stroke="#a5dad6"><rect x="4" y="2" width="39" height="38" rx="6"/><path d="M11 13L15 17L20 10M11 25L15 29L20 22M26 14H36M26 26H36"/></g>
+ <text x="87" y="27" class="small" fill="#a5dad6">05 / ENGINEERING MINDSET</text><text x="87" y="52" class="head">Problem Solving</text>
+ <text x="87" y="78" class="body">Algorithms · Debugging · Testing · MVP design</text>
+</g>
+</svg>
